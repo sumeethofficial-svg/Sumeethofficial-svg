@@ -7,5 +7,5 @@
 </div>
 
 <div align="center">
-  <p>Building AI + infra things: MCP gateways, agents, and Kubernetes. Portfolio: <a href="https://sumeeth.xyz">sumeeth.xyz</a></p>
+  <p>Building AI + infra things: MCP gateways, agents, and Kubernetes. Portfolio: </p>
 </div>
