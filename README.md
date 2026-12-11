@@ -1,7 +1,7 @@
 <samp>
 AI engineer / SWE building with ai: agents, the infra they run on, and the products around them. mostly typescript, lately rust.
 <br><br>
-agents // mcp // kubernetes // full-stack
+ai agents // memory // kubernetes // sandboxes // harness 
 <br><br>
 <a href="https://sumeeth.xyz">website</a> | <a href="https://x.com/sumedev_">x</a> | <a href="https://www.linkedin.com/in/sumeethhb04">linkedin</a> | <a href="mailto:sumeethworks@gmail.com">email</a> | <a href="https://medium.com/@sumeethworks">blogs</a>
 <br><br><br>
