@@ -1,5 +1,5 @@
 <samp>
-ai engineer / swe building with ai: agents, the infra they run on, and the products around them. mostly typescript, lately rust.
+AI engineer / SWE building with ai: agents, the infra they run on, and the products around them. mostly typescript, lately rust.
 <br><br>
 agents // mcp // kubernetes // full-stack
 <br><br>
